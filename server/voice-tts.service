@@ -1,0 +1,21 @@
+[Unit]
+Description=Free Bangla TTS fallback for the voice agent demo (sherpa-onnx VITS)
+After=network.target
+
+[Service]
+DynamicUser=yes
+WorkingDirectory=/opt/voice-tts
+Environment=TTS_PORT=8795 TTS_CACHE=/var/cache/voice-tts
+CacheDirectory=voice-tts
+ExecStart=/opt/voice-tts/venv/bin/python /opt/voice-tts/tts_server.py
+Restart=on-failure
+MemoryMax=700M
+CPUQuota=250%
+Nice=10
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+
+[Install]
+WantedBy=multi-user.target

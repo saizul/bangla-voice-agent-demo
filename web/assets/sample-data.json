@@ -1,0 +1,91 @@
+{
+  "_note": "ALL DATA IS INVENTED FOR THE DEMO. No real people, companies or phone numbers.",
+  "agency": {
+    "name_en": "Sample Overseas Careers (demo agency)",
+    "name_bn": "স্যাম্পল ওভারসিজ ক্যারিয়ার্স (ডেমো এজেন্সি)",
+    "agent_en": "Mira",
+    "agent_bn": "মীরা",
+    "office_hours": "Saturday to Thursday, 10 AM to 6 PM (Dhaka time)",
+    "office": "Demo office, Dhaka (sample address)"
+  },
+  "candidates": [
+    {
+      "ref": "RA-1042",
+      "name": "Rahim Uddin",
+      "name_bn": "রহিম উদ্দিন",
+      "phone": "01700-000142",
+      "job": "Construction worker",
+      "country": "Saudi Arabia",
+      "status": "Medical passed. Visa application submitted to the embassy on 2026-12-10.",
+      "next_step": "Wait for visa stamping (usually 10 to 14 working days). Then BMET emigration clearance and pre-departure orientation.",
+      "missing_docs": [],
+      "reminder": "Visa update expected next week. Keep your phone on.",
+      "reminder_bn": "আপনার ভিসার আপডেট আগামী সপ্তাহে আসার কথা। দয়া করে ফোন খোলা রাখবেন।"
+    },
+    {
+      "ref": "RA-1057",
+      "name": "Fatema Akter",
+      "name_bn": "ফাতেমা আক্তার",
+      "phone": "01700-000157",
+      "job": "Caregiver",
+      "country": "Japan",
+      "status": "Japanese language training (N4 level) in progress. Interview with the employer passed.",
+      "next_step": "Submit the police clearance certificate, then the certificate of eligibility (COE) process starts.",
+      "missing_docs": [
+        "Police clearance certificate"
+      ],
+      "reminder": "Police clearance certificate is still missing. Please submit it by 2026-12-26.",
+      "reminder_bn": "আপনার পুলিশ ক্লিয়ারেন্স সার্টিফিকেট এখনও জমা হয়নি। দয়া করে ২৬ ডিসেম্বরের মধ্যে জমা দিন।"
+    },
+    {
+      "ref": "RA-1063",
+      "name": "Sumon Mia",
+      "name_bn": "সুমন মিয়া",
+      "phone": "01700-000163",
+      "job": "Light vehicle driver",
+      "country": "United Arab Emirates",
+      "status": "Documents under review.",
+      "next_step": "Medical test booked on 2026-12-22 at 10:00 AM at the demo medical centre, Dhaka. Bring passport and 2 photos.",
+      "missing_docs": [
+        "Clear passport copy",
+        "Driving licence verification"
+      ],
+      "reminder": "Medical test on 22 December at 10 AM. Bring your passport and two photos.",
+      "reminder_bn": "২২ ডিসেম্বর সকাল ১০টায় আপনার মেডিকেল টেস্ট। পাসপোর্ট আর দুই কপি ছবি সঙ্গে আনবেন।"
+    },
+    {
+      "ref": "RA-1071",
+      "name": "Nusrat Jahan",
+      "name_bn": "নুসরাত জাহান",
+      "phone": "01700-000171",
+      "job": "Hotel housekeeping staff",
+      "country": "Malaysia",
+      "status": "Visa approved.",
+      "next_step": "BMET smart card (emigration clearance) in progress. Pre-departure orientation on 2027-01-05. Flight tentatively mid January 2027.",
+      "missing_docs": [],
+      "reminder": "Pre-departure orientation on 5 January at 9 AM.",
+      "reminder_bn": "৫ জানুয়ারি সকাল ৯টায় আপনার প্রি-ডিপারচার ওরিয়েন্টেশন।"
+    },
+    {
+      "ref": "RA-1088",
+      "name": "Kamal Hossain",
+      "name_bn": "কামাল হোসেন",
+      "phone": "01700-000188",
+      "job": "Electrician",
+      "country": "Qatar",
+      "status": "Shortlisted after the first interview.",
+      "next_step": "Trade test on 2026-12-28 at the demo training centre. Bring your skill certificate.",
+      "missing_docs": [
+        "Electrical skill certificate (copy)"
+      ],
+      "reminder": "Trade test on 28 December. Bring your skill certificate.",
+      "reminder_bn": "২৮ ডিসেম্বর আপনার ট্রেড টেস্ট। স্কিল সার্টিফিকেট সঙ্গে আনবেন।"
+    }
+  ],
+  "faq": [
+    "Documents usually needed: passport valid at least 6 months (ideally 2 years), NID, passport-size photos with white background, police clearance, education or skill certificates, medical report (GAMCA for Gulf countries), BMET registration.",
+    "Typical steps: registration and interview -> job offer -> medical test -> visa application -> visa stamping -> BMET emigration clearance (smart card) -> pre-departure orientation -> flight.",
+    "Fees are only quoted by a human counsellor in writing with an official receipt. Never pay brokers or anyone asking for money by phone.",
+    "Office hours: Saturday to Thursday, 10 AM to 6 PM."
+  ]
+}
